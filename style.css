@@ -1,0 +1,129 @@
+:root { 
+    --accent: #00ff88; 
+    --bg: hsl(0, 0%, 2%); 
+    --card: rgba(255, 255, 255, 0.05); 
+}
+
+body { 
+    background: var(--bg); 
+    color: #fff; 
+    font-family: 'Inter', sans-serif; 
+    padding: 40px; 
+}
+
+.app-container { 
+    max-width: 650px; 
+    margin: auto; 
+}
+
+/* Glassmorphism UI */
+.header h1 { 
+    color: var(--accent); 
+    font-size: 3rem; 
+    margin-bottom: 0; 
+    text-shadow: 0 0 20px rgba(0,255,136,0.3); 
+}
+
+.header p { 
+    color: #888; 
+    margin-bottom: 30px; 
+}
+
+.form-box { 
+    background: var(--card); 
+    padding: 25px; 
+    border-radius: 16px; 
+    border: 1px solid rgba(255,255,255,0.1); 
+    backdrop-filter: blur(10px);
+    margin-bottom: 30px; 
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+.input-row { 
+    display: flex; 
+    gap: 12px; 
+    margin-bottom: 12px; 
+}
+
+input, select { 
+    background: #111; 
+    border: 1px solid #333; 
+    color: #fff; 
+    padding: 12px; 
+    border-radius: 8px; 
+    font-size: 0.9rem; 
+}
+
+input { flex: 2; }
+select { flex: 1; cursor: pointer; }
+
+.btn-save { 
+    background: var(--accent); 
+    color: #000; 
+    border: none; 
+    padding: 12px; 
+    border-radius: 8px; 
+    font-weight: bold; 
+    cursor: pointer; 
+    width: 100%;
+    transition: 0.3s; 
+    letter-spacing: 1px;
+}
+
+.btn-save:hover { 
+    background: #fff; 
+    transform: scale(1.02); 
+}
+
+/* Task Cards */
+.task-list { 
+    display: grid; 
+    gap: 12px; 
+}
+
+.task-card { 
+    background: var(--card); 
+    padding: 18px; 
+    border-radius: 12px; 
+    border: 1px solid rgba(255,255,255,0.08); 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    transition: 0.3s;
+}
+
+.task-card:hover { 
+    background: rgba(255,255,255,0.1); 
+    border-color: var(--accent); 
+}
+
+.priority-High { border-right: 4px solid #ff4757; }
+.priority-Medium { border-right: 4px solid #ffa502; }
+.priority-Low { border-right: 4px solid #2ed573; }
+
+.task-info h4 { margin: 0; font-size: 1.1rem; }
+.task-info span { font-size: 0.75rem; color: var(--accent); font-weight: bold; }
+
+.actions { display: flex; gap: 15px; align-items: center; }
+.copy-btn { 
+    cursor: pointer; 
+    color: #888; 
+    font-size: 0.8rem; 
+    background: #222; 
+    padding: 4px 8px; 
+    border-radius: 4px; 
+    border: 1px solid #444; 
+}
+.copy-btn:hover { color: var(--accent); }
+.btn-del { color: #ff4757; text-decoration: none; font-size: 1.2rem; }
+/* Task Counter Badge Styling */
+.task-count-badge {
+    position: absolute;
+    top: 90px; /* একটু নিচে নামিয়ে দিলাম যাতে হেডারের সাথে এলাইন থাকে */
+    right: 20px;
+    font-size: 0.8rem;
+    color: #7e7979; /* একটু হাইলাইট কালার দিলাম যাতে বোঝা যায় */
+    letter-spacing: 0.5px;
+    font-weight: 500;
+    opacity: 0.8;
+}
